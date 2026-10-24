@@ -13,10 +13,10 @@ public static class SpaceGameInput
 #if ENABLE_INPUT_SYSTEM
             Keyboard keys = Keyboard.current;
             if (keys == null) return Vector3.zero;
-            float x = (keys.dKey.isPressed || keys.rightArrowKey.isPressed ? 1f : 0f)
-                - (keys.aKey.isPressed || keys.leftArrowKey.isPressed ? 1f : 0f);
-            float z = (keys.wKey.isPressed || keys.upArrowKey.isPressed ? 1f : 0f)
-                - (keys.sKey.isPressed || keys.downArrowKey.isPressed ? 1f : 0f);
+            float x = (keys.wKey.isPressed || keys.rightArrowKey.isPressed ? 1f : 0f)
+                - (keys.sKey.isPressed || keys.leftArrowKey.isPressed ? 1f : 0f);
+            float z = (keys.aKey.isPressed || keys.upArrowKey.isPressed ? 1f : 0f)
+                - (keys.dKey.isPressed || keys.downArrowKey.isPressed ? 1f : 0f);
             float y = (keys.spaceKey.isPressed ? 1f : 0f)
                 - (keys.leftCtrlKey.isPressed || keys.cKey.isPressed ? 1f : 0f);
             return Vector3.ClampMagnitude(new Vector3(x, y, z), 1f);

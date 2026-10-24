@@ -1,0 +1,42 @@
+[2026-10-24T11:09:25.488Z][INFO] Command-line: /home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Resources/PackageManager/Server/UnityPackageManager server -s 22880 --ipc-path /tmp/Unity-Upm-22880.sock -l 2 --log-file '/home/clevy/My project/Logs/upm.log'
+[2026-10-24T11:09:25.502Z][INFO] IPC server started (IPC path=/tmp/Unity-Upm-22880.sock).
+[2026-10-24T11:09:25.502Z][INFO] Hint: To connect to this UPM instance, launch Unity with the command-line parameter -upmIpcPath Upm-22880.
+[2026-10-24T11:09:26.478Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:09:26.493Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:09:26.602Z][INFO] project:list-packages --> 200 (124 ms)
+[2026-10-24T11:09:27.925Z][INFO] project:list-packages --> 200 (1432 ms)
+[2026-10-24T11:09:28.148Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:09:28.159Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-24T11:09:28.169Z][INFO] config:project:get-registries --> 200 (10 ms)
+[2026-10-24T11:09:28.209Z][INFO] project:list-packages --> 200 (60 ms)
+[2026-10-24T11:09:43.928Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:09:43.948Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:09:43.998Z][INFO] project:list-packages --> 200 (70 ms)
+[2026-10-24T11:09:44.026Z][INFO] project:list-packages --> 200 (78 ms)
+[2026-10-24T11:09:44.182Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-24T11:09:44.183Z][INFO] config:project:get-registries --> 200 (1 ms)
+[2026-10-24T11:09:45.936Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:09:46.025Z][INFO] project:list-packages --> 200 (89 ms)
+[2026-10-24T11:09:48.291Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:09:48.336Z][INFO] project:list-packages --> 200 (45 ms)
+[2026-10-24T11:42:28.034Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:42:28.098Z][INFO] project:list-packages --> 200 (64 ms)
+[2026-10-24T11:42:28.327Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-24T11:42:28.330Z][INFO] config:project:get-registries --> 200 (3 ms)
+[2026-10-24T11:43:02.863Z][INFO] project:list-packages <-- Request received
+params: {}
+[2026-10-24T11:43:02.910Z][INFO] project:list-packages --> 200 (47 ms)
+[2026-10-24T11:43:03.186Z][INFO] config:project:get-registries <-- Request received
+params: {}
+[2026-10-24T11:43:03.189Z][INFO] config:project:get-registries --> 200 (3 ms)
