@@ -52,6 +52,7 @@
     <Analyzer Include="/home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/TargetingPacks/netstandard2.1/analyzers/dotnet/roslyn4.0/cs/System.Text.Json.SourceGeneration.dll" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Assets/Game/Scripts/NewMonoBehaviourScript.cs" />
     <Compile Include="Assets/Game/Scripts/GarbageItem.cs" />
     <Compile Include="Assets/Game/Scripts/PlayerMovement.cs" />
     <Compile Include="Assets/Game/Scripts/PlaceholderBootstrap.cs" />
@@ -59,6 +60,7 @@
     <Compile Include="Assets/Game/Scripts/SpacePlayerController.cs" />
     <Compile Include="Assets/Game/Scripts/TwoHandGarbageCollector.cs" />
     <Compile Include="Assets/Game/Scripts/TrashController.cs" />
+    <Compile Include="Assets/Game/Scripts/PanelController.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

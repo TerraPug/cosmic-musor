@@ -481,6 +481,8 @@
 -analyzer:"/home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.SourceGenerators.dll"
 -analyzer:"/home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Tools/BuildPipeline/Unity.SourceGenerators/Unity.UIToolkit.SourceGenerator.dll"
 "Assets/Game/Scripts/GarbageItem.cs"
+"Assets/Game/Scripts/NewMonoBehaviourScript.cs"
+"Assets/Game/Scripts/PanelController.cs"
 "Assets/Game/Scripts/PlaceholderBootstrap.cs"
 "Assets/Game/Scripts/PlayerMovement.cs"
 "Assets/Game/Scripts/SpaceGameInput.cs"

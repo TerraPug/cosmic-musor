@@ -8,10 +8,11 @@ public class TrashController : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        Debug.Log(other);
         if (!isActiveAndEnabled) return;
         GarbageItem item = other.GetComponentInParent<GarbageItem>();
         if (item == null || !item.isActiveAndEnabled || item.IsHeld) return;
-
+        Debug.Log(item);
         // Исключаем повторную сдачу до отложенного удаления объекта.
         item.gameObject.SetActive(false);
         Destroy(item.gameObject);
