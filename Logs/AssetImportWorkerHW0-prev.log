@@ -16,31 +16,31 @@ Branch:                  6000.6/staging
 Build type:              Release
 Batch mode:              YES
 System name:             Linux
-Distro version:          #1 SMP PREEMPT_DYNAMIC Fri, 23 Oct 2026 15:03:58 +0000
-Kernel version:          7.3.0-4-cachyos
+Distro version:          #1 SMP PREEMPT_DYNAMIC Sat, 07 Nov 2026 13:54:44 +0000
+Kernel version:          7.3.3-1-cachyos
 Architecture:            x86_64
 Window Protocol:         Wayland (XWayland)
-Available memory:        31933 MB
-Date:                    2026-10-31T13:05:38Z
+Available memory:        31932 MB
+Date:                    2026-11-14T13:03:03Z
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clevy" at "2026-10-31T13:05:38.836669Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clevy" at "2026-11-14T13:03:03.182133Z"
 [SignatureVerifier] Application signature verification not supported on this platform.
 [Licensing::Client] Error: HandshakeResponse reported an error:
 	ResponseCode: 505
 	ResponseStatus: Unsupported protocol version '1.18.3'.
 [Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-clevy"
 [Licensing::IpcConnector] LicenseClient-clevy channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clevy-6000.6.7" at "2026-10-31T13:05:38.838698Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clevy-6000.6.7" at "2026-11-14T13:03:03.183395Z"
 [SignatureVerifier] Application signature verification not supported on this platform.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              0024383c42fd48d280f6e74bcf138c4a
-  Correlation Id:          9f2d197f81becfb346fa9259717ddaac
-  External correlation Id: 8142365570676472966
+  Session Id:              ab8a6d0f2dc04020a696ec889de9c14f
+  Correlation Id:          5bccb086cb0d47a89a166f3397ce2728
+  External correlation Id: 2514224691432332127
   Machine Id:              SUOVSL91XLt6UtBbDfCWrf+elOw=
 [Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-clevy-6000.6.7" (connect: 0.00s, validation: 0.00s, handshake: 0.00s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clevy-6000.6.7-notifications" at "2026-10-31T13:05:38.841818Z"
-[Licensing::Module] Licensing Background thread has ended after 0.01s
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-clevy-6000.6.7-notifications" at "2026-11-14T13:03:03.186489Z"
+[Licensing::Module] Licensing Background thread has ended after 0.00s
 Selected window backend: (null) 
 Desktop is 1920 x 1080 @ 60 Hz
 Initialize udev device monitor.
@@ -57,9 +57,9 @@ AssetImportWorkerHW0
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-46137
+40517
 -parentPid
-34883
+53211
 -analyticsCloudUserId
 anonymous
 -analyticsCloudProjectId
@@ -121,16 +121,16 @@ Successfully changed project path to: /home/clevy/My project
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [139843729586944]  Target information:
+Player connection [140258079255296]  Target information:
 
-Player connection [139843729586944]  * "[IP] 192.168.0.117 [Port] 0 [Flags] 2 [Guid] 2753491789 [EditorId] 2753491789 [Version] 1048832 [Id] LinuxEditor(16,62.86.0.0) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140258079255296]  * "[IP] 192.168.0.117 [Port] 0 [Flags] 2 [Guid] 2658680837 [EditorId] 2658680837 [Version] 1048832 [Id] LinuxEditor(16,23.86.0.0) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [139843729586944]  * "[IP] 192.168.0.118 [Port] 0 [Flags] 2 [Guid] 2753491789 [EditorId] 2753491789 [Version] 1048832 [Id] LinuxEditor(16,62.86.0.0) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140258079255296]  * "[IP] 192.168.0.118 [Port] 0 [Flags] 2 [Guid] 2658680837 [EditorId] 2658680837 [Version] 1048832 [Id] LinuxEditor(16,23.86.0.0) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [139843729586944]  * "[IP] 62.86.0.0 [Port] 0 [Flags] 2 [Guid] 2753491789 [EditorId] 2753491789 [Version] 1048832 [Id] LinuxEditor(16,62.86.0.0) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
+Player connection [140258079255296]  * "[IP] 23.86.0.0 [Port] 0 [Flags] 2 [Guid] 2658680837 [EditorId] 2658680837 [Version] 1048832 [Id] LinuxEditor(16,23.86.0.0) [Debug] 1 [PackageName] LinuxEditor [ProjectName] Editor" 
 
-Player connection [139843729586944] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [139843729586944] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [140258079255296] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [140258079255296] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -193,7 +193,7 @@ GfxDevice: creating device client; kGfxThreadingModeThreaded
 [vulkan] Loaded instance function vkGetPhysicalDeviceProperties
 [vulkan] Loaded instance function vkEnumeratePhysicalDevices
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x56116a29ba20 [0]: "NVIDIA GeForce RTX 3060" deviceType=2 vendorID=10de deviceID=2544
+[Vulkan init] Physical Device 0x560650d167e0 [0]: "NVIDIA GeForce RTX 3060" deviceType=2 vendorID=10de deviceID=2544
 Vulkan detection: 2
 [Vulkan init] extensions: count=25
 [Vulkan init] extensions: name=VK_EXT_acquire_drm_display [enabled=0, external=0]
@@ -283,10 +283,10 @@ Vulkan detection: 2
 [vulkan] Loaded instance function vkCmdEndDebugUtilsLabelEXT
 [vulkan] Loaded instance function vkCmdInsertDebugUtilsLabelEXT
 [Vulkan init] SelectPhysicalDevice requestedDeviceIndex=-1 xrDevice=(nil)
-[Vulkan init] Physical Device 0x56116a184090 [0]: "NVIDIA GeForce RTX 3060" deviceType=2 vendorID=10de deviceID=2544
-[Vulkan init] Selected physical device 0x56116a184090
+[Vulkan init] Physical Device 0x560650b27240 [0]: "NVIDIA GeForce RTX 3060" deviceType=2 vendorID=10de deviceID=2544
+[Vulkan init] Selected physical device 0x560650b27240
 [Vulkan init] Graphics queue count=1
-[Vulkan init] extensions: count=288
+[Vulkan init] extensions: count=290
 [Vulkan init] extensions: name=VK_AMD_buffer_marker [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_4444_formats [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_EXT_attachment_feedback_loop_dynamic_state [enabled=0, external=0]
@@ -298,6 +298,7 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_EXT_color_write_enable [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_conditional_rendering [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_conservative_rasterization [enabled=1, external=0]
+[Vulkan init] extensions: name=VK_EXT_cooperative_matrix_maintenance1 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_custom_border_color [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_custom_resolve [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_depth_bias_control [enabled=0, external=0]
@@ -312,7 +313,6 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_EXT_device_address_binding_report [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_device_fault [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_device_generated_commands [enabled=0, external=0]
-[Vulkan init] extensions: name=VK_EXT_device_memory_report [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_discard_rectangles [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_display_control [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_EXT_dynamic_rendering_unused_attachments [enabled=0, external=0]
@@ -420,6 +420,7 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_KHR_driver_properties [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_dynamic_rendering [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_dynamic_rendering_local_read [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_extended_flags [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_external_fence [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_external_fence_fd [enabled=1, external=0]
 [Vulkan init] extensions: name=VK_KHR_external_memory [enabled=1, external=0]
@@ -508,6 +509,7 @@ Vulkan detection: 2
 [Vulkan init] extensions: name=VK_KHR_video_decode_h265 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_decode_queue [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_decode_vp9 [enabled=0, external=0]
+[Vulkan init] extensions: name=VK_KHR_video_encode_feedback2 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_encode_h264 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_encode_h265 [enabled=0, external=0]
 [Vulkan init] extensions: name=VK_KHR_video_encode_intra_refresh [enabled=0, external=0]
@@ -719,24 +721,24 @@ Vulkan detection: 2
 [vulkan] Loaded instance function vkCmdDebugMarkerEndEXT
 [vulkan] Failed to load device function vkCmdDebugMarkerInsertEXT
 [vulkan] Loaded instance function vkCmdDebugMarkerInsertEXT
-Vulkan API version 1.1.0 (1.4.351 supported by driver, 1.1.0 requested)
+Vulkan API version 1.1.0 (1.4.357 supported by driver, 1.1.0 requested)
 Vulkan vendor=[NVIDIA] id=[10de]
 Vulkan renderer=[NVIDIA GeForce RTX 3060] id=[2544]
 Vulkan device type 2
-Vulkan driverversion=[615.312.512 (0x99d38200)] uint=[-1714191872]
-Vulkan driverLibraryString=[NVIDIA (4), 615.78.08]
-Vulkan PSO: cache data not found [path=/tmp/DefaultCompany/My project/vulkan_pso_cache.bin]
+Vulkan driverversion=[620.280.384 (0x9b118180)] uint=[-1693351552]
+Vulkan driverLibraryString=[NVIDIA (4), 620.70.06]
+Vulkan PSO: Cache data successfully loaded [size=248378,path=/tmp/DefaultCompany/My project/vulkan_pso_cache.bin]
 Initialize mono
 Mono path[0] = '/home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed'
 Mono path[1] = '/home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = '/home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-linux'
 Mono config path = '/home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56189
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56570
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: /home/clevy/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport/UnityEditor.LinuxStandalone.Extensions.dll
-Registered in 0,000704 seconds.
+Registered in 0,000724 seconds.
 Native extension for LinuxStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -747,22 +749,23 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0,540 seconds
-Domain Reload Profiling: 954ms
-	BeginReloadAssembly (63ms)
+- Finished resetting the current domain, in  0,517 seconds
+Domain Reload Profiling: 918ms
+	BeginReloadAssembly (60ms)
 	RebuildCommonClasses (4ms)
 	RebuildNativeTypeToScriptingClass (10ms)
-	initialDomainReloadingComplete (59ms)
-	LoadAllAssembliesAndSetupDomain (277ms)
-		LoadAssemblies (62ms)
-		TypeCache.Refresh (180ms)
-			TypeCache.ScanAssembly (168ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (275ms)
+		LoadAssemblies (59ms)
+		TypeCache.Refresh (186ms)
+			TypeCache.ScanAssembly (174ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (542ms)
+	FinalizeReload (519ms)
 		SetupLoadedEditorAssemblies (0ms)
+			InitializePlatformSupportModulesInManaged (3ms)
 			BeforeProcessingInitializeOnLoad (108ms)
-			ProcessInitializeOnLoadAttributes (115ms)
-			ProcessInitializeOnLoadMethodAttributes (220ms)
+			ProcessInitializeOnLoadAttributes (92ms)
+			ProcessInitializeOnLoadMethodAttributes (227ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -782,344 +785,76 @@ Native extension for LinuxStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0,591 seconds
-Domain Reload Profiling: 1219ms
-	BeginReloadAssembly (168ms)
-		DisableScriptedObjects (8ms)
-		CreateAndSetChildDomain (31ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (39ms)
-	LoadAllAssembliesAndSetupDomain (405ms)
-		LoadAssemblies (205ms)
-		TypeCache.Refresh (108ms)
-			TypeCache.ScanAssembly (97ms)
-		AnalyzeDomain (35ms)
-			BuildScriptInfoCaches (32ms)
-	FinalizeReload (592ms)
+- Finished resetting the current domain, in  0,674 seconds
+Domain Reload Profiling: 1529ms
+	BeginReloadAssembly (229ms)
+		DisableScriptedObjects (10ms)
+		CreateAndSetChildDomain (45ms)
+	RebuildCommonClasses (12ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (51ms)
+	LoadAllAssembliesAndSetupDomain (546ms)
+		LoadAssemblies (292ms)
+		TypeCache.Refresh (157ms)
+			TypeCache.ScanAssembly (141ms)
+		AnalyzeDomain (48ms)
+			BuildScriptInfoCaches (44ms)
+	FinalizeReload (675ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (86ms)
-			ProcessInitializeOnLoadAttributes (230ms)
-			ProcessInitializeOnLoadMethodAttributes (49ms)
-		AwakeInstancesAfterBackupRestoration (6ms)
+			BeforeProcessingInitializeOnLoad (105ms)
+			ProcessInitializeOnLoadAttributes (269ms)
+			ProcessInitializeOnLoadMethodAttributes (52ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
 AcceleratorClientConnectionCallback - disconnected - :0
 AutoLocale: current locale expects 'C' but got 'ru_RU.UTF-8'Launched and connected shader compiler UnityShaderCompiler after 0.01 seconds
 Unloading 65 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4660 unused Assets / (9.8 MB). Loaded Objects now: 5559.
-Memory consumption went from 198.9 MB to 189.1 MB.
-Total: 9.558663 ms (FindLiveObjects: 0.374255 ms CreateObjectMapping: 0.224583 ms MarkObjects: 5.289242 ms  DeleteObjects: 3.563810 ms)
+Unloading 4663 unused Assets / (8.6 MB). Loaded Objects now: 5563.
+Memory consumption went from 198.9 MB to 190.4 MB.
+Total: 10.696155 ms (FindLiveObjects: 0.430635 ms CreateObjectMapping: 0.252318 ms MarkObjects: 6.103824 ms  DeleteObjects: 3.800485 ms)
 
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 64 unused Assets / (5.2 MB). Loaded Objects now: 5559.
+Unloading 64 unused Assets / (5.2 MB). Loaded Objects now: 5563.
 Memory consumption went from 193.8 MB to 188.6 MB.
-Total: 6.044088 ms (FindLiveObjects: 0.254711 ms CreateObjectMapping: 0.108698 ms MarkObjects: 4.439705 ms  DeleteObjects: 1.138269 ms)
+Total: 8.508850 ms (FindLiveObjects: 0.271586 ms CreateObjectMapping: 0.114475 ms MarkObjects: 5.214583 ms  DeleteObjects: 2.741763 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-10-31T13:05:42.711847Z
-  Time since last request: 17149.79319380599918 seconds.
+  Time of request: 2026-11-14T13:03:07.699357Z
+  Time since last request: 10741.72201450399916 seconds.
   importAddress: GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
 Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: 'ca3a29e853351200db287d92c61b3e33') in 0.059 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=937fbb994414d959846c7e1fe8a52a1c DependenciesID=256a2ceb2037e808200c1162387f739c StaticDependenciesID=7ba851c3fdeed2fc17f16d7791c8f80d 
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '6deb73607449fa0fd01f057653b41bc8') in 0.074 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ec216afea81dc5e0b218ae212c4c11ed DependenciesID=c1556c9f67ba86d49fc5b2768221866f StaticDependenciesID=94eb5bbfe3d5652476124f7cbe1a9225 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 1
 ========================================================================
 Received Import Request.
-  Time of request: 2026-10-31T13:05:42.781588Z
-  Time since last request: 0.000026808 seconds.
-  importAddress: GUID: 453d8bc477760cb438947b378b82fc70 - Path: Assets/Game/Scripts/TrashController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 453d8bc477760cb438947b378b82fc70 - Path: Assets/Game/Scripts/TrashController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 453d8bc477760cb438947b378b82fc70' -> (Import Result ID: 'ac43b66f58d19a0479c5801927ff9e48') in 0.018 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53afd2ea7c9dec4e926db7d20435947d DependenciesID=d22cd14a61274fb1819895b953ff1780 StaticDependenciesID=6b2e238bbcc9bd41070bad69ff5363dd 
+  Time of request: 2026-11-14T13:03:07.783294Z
+  Time since last request: 0.00001901 seconds.
+  importAddress: GUID: ffca5c0578be0b5a5b4a42ee34678f86 - Path: Assets/Game/Scripts/WeaponSystem.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ffca5c0578be0b5a5b4a42ee34678f86 - Path: Assets/Game/Scripts/WeaponSystem.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ffca5c0578be0b5a5b4a42ee34678f86' -> (Import Result ID: 'e7f48d798afaa5d8c4c06d60136031cf') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=da963ccf9e1bb7479e89105c6edb9dec DependenciesID=760a5b587f0c7915521d229f8eb3a7ae StaticDependenciesID=6a75d56700bf0810bdb422a998773016 
 Number of updated asset objects reloaded before import = 0
 Number of asset objects unloaded after import = 0
 ========================================================================
 Received Import Request.
-  Time of request: 2026-10-31T13:05:42.808022Z
-  Time since last request: 0.000357207 seconds.
-  importAddress: GUID: 9e34c2be6812481bb14e9825db94df0f - Path: Assets/Game/Scripts/SpaceGameInput.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9e34c2be6812481bb14e9825db94df0f - Path: Assets/Game/Scripts/SpaceGameInput.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9e34c2be6812481bb14e9825db94df0f' -> (Import Result ID: '8145d432689d649b7660cbdbcba8d5e6') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7d643ebf33f4c671d5e52795ac953f90 DependenciesID=9f79b5b5896bd3704840f11695c6cc44 StaticDependenciesID=6062d6cc872509dcee1ea7e5ea0f70ea 
+  Time of request: 2026-11-14T13:03:07.804742Z
+  Time since last request: 0.000152689 seconds.
+  importAddress: GUID: 9e5428bf4c6c2ceb1bf71acf479fb90e - Path: Assets/Weapon.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9e5428bf4c6c2ceb1bf71acf479fb90e - Path: Assets/Weapon.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9e5428bf4c6c2ceb1bf71acf479fb90e' -> (Import Result ID: '6868f84ff1e64ace8d40ac6c3dffdc35') in 0.032 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dee282f143cedbc054e4c6deb9f5238b DependenciesID=fe27af06d8e1a55e4534e095b55b4154 StaticDependenciesID=356e32b7c3805daeeced178bf4d46991 
 Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
+Number of asset objects unloaded after import = 7
 ========================================================================
 Received Prepare
 AcceleratorClientConnectionCallback - disconnected - :0
 Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 66 unused Assets / (5.2 MB). Loaded Objects now: 5561.
-Memory consumption went from 194.6 MB to 189.5 MB.
-Total: 8.221726 ms (FindLiveObjects: 0.347863 ms CreateObjectMapping: 0.134665 ms MarkObjects: 6.335555 ms  DeleteObjects: 1.277746 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-10-31T13:47:47.798954Z
-  Time since last request: 2524.92627898199999 seconds.
-  importAddress: GUID: 39dd8675c5e164a31bd0dea2fb5dc3f2 - Path: Assets/Game/Scripts/New Folder - Importer: PreviewImporter
-Importing 'GUID: 39dd8675c5e164a31bd0dea2fb5dc3f2 - Path: Assets/Game/Scripts/New Folder - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 39dd8675c5e164a31bd0dea2fb5dc3f2' -> (Import Result ID: 'c0be9bf914084661251d52f0e663f5d9') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1496cb18b9129c68f6c35c1138c60888 DependenciesID=68ea427b957c8a54618a714caf4d7c97 StaticDependenciesID=70d6c32b2a9e3edf70e349a84b09b74c 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-10-31T13:47:48.728428Z
-  Time since last request: 0.921453239 seconds.
-  importAddress: GUID: 39dd8675c5e164a31bd0dea2fb5dc3f2 - Path: Assets/Game/Scripts/New Folder - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 39dd8675c5e164a31bd0dea2fb5dc3f2 - Path: Assets/Game/Scripts/New Folder - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 39dd8675c5e164a31bd0dea2fb5dc3f2' -> (Import Result ID: 'aa5c5cbb70bdf507581ccee71cc9446b') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dae96a9541881bf9b593d4208257d303 DependenciesID=4919aa943711a786d7c09db1432fd19d StaticDependenciesID=afaad109c4093e571aed61140cb76bd6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Unloading 64 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4648 unused Assets / (7.6 MB). Loaded Objects now: 5562.
-Memory consumption went from 197.4 MB to 189.7 MB.
-Total: 8.401157 ms (FindLiveObjects: 0.498753 ms CreateObjectMapping: 0.333838 ms MarkObjects: 5.031305 ms  DeleteObjects: 2.407214 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-10-31T13:49:00.415992Z
-  Time since last request: 71.677670275 seconds.
-  importAddress: GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter
-Importing 'GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 49abd25c95ba523ee9de3a7432b59c70' -> (Import Result ID: 'e6ceb73025cdb2e9d546593f7b70ccb3') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ade5d71a72fd35fa2c3d611d532c5aa DependenciesID=5d7bfdd3837f49f71fe50e8a47925afe StaticDependenciesID=e9cd017c0f0d9e28cec4fbddc0947d19 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-10-31T13:49:01.289349Z
-  Time since last request: 0.865012653 seconds.
-  importAddress: GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 49abd25c95ba523ee9de3a7432b59c70' -> (Import Result ID: '191b0a0326f2f056b9a7edbd46d5839e') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=406ab255edccbb4a5e5eb1a829bcf267 DependenciesID=1a9a99fb40e98575beb8e2f928ab542b StaticDependenciesID=27111ef32dc7915445209787b055c3cb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Native extension for LinuxStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.637 seconds
-Domain Reload Profiling: 1222ms
-	BeginReloadAssembly (165ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (39ms)
-	RebuildCommonClasses (8ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (32ms)
-	LoadAllAssembliesAndSetupDomain (371ms)
-		LoadAssemblies (209ms)
-		TypeCache.Refresh (9ms)
-		AnalyzeDomain (92ms)
-			BuildScriptInfoCaches (89ms)
-	FinalizeReload (638ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (99ms)
-			ProcessInitializeOnLoadAttributes (224ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-		AwakeInstancesAfterBackupRestoration (15ms)
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4656 unused Assets / (7.6 MB). Loaded Objects now: 5613.
-Memory consumption went from 203.0 MB to 195.4 MB.
-Total: 7.009947 ms (FindLiveObjects: 0.364502 ms CreateObjectMapping: 0.189898 ms MarkObjects: 4.556209 ms  DeleteObjects: 1.789716 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4647 unused Assets / (6.8 MB). Loaded Objects now: 5613.
-Memory consumption went from 203.3 MB to 196.5 MB.
-Total: 9.103961 ms (FindLiveObjects: 0.427981 ms CreateObjectMapping: 0.234917 ms MarkObjects: 5.894665 ms  DeleteObjects: 2.411758 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Native extension for LinuxStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.566 seconds
-Domain Reload Profiling: 1140ms
-	BeginReloadAssembly (157ms)
-		DisableScriptedObjects (8ms)
-		CreateAndSetChildDomain (37ms)
-	RebuildCommonClasses (8ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (31ms)
-	LoadAllAssembliesAndSetupDomain (368ms)
-		LoadAssemblies (191ms)
-		TypeCache.Refresh (9ms)
-		AnalyzeDomain (98ms)
-			BuildScriptInfoCaches (95ms)
-	FinalizeReload (567ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (93ms)
-			ProcessInitializeOnLoadAttributes (223ms)
-			ProcessInitializeOnLoadMethodAttributes (49ms)
-		AwakeInstancesAfterBackupRestoration (19ms)
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4656 unused Assets / (7.5 MB). Loaded Objects now: 5616.
-Memory consumption went from 203.1 MB to 195.6 MB.
-Total: 6.981513 ms (FindLiveObjects: 0.372314 ms CreateObjectMapping: 0.190226 ms MarkObjects: 4.529762 ms  DeleteObjects: 1.784878 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-10-31T13:52:29.996032Z
-  Time since last request: 208.693635817 seconds.
-  importAddress: GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter
-Importing 'GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 49abd25c95ba523ee9de3a7432b59c70' -> (Import Result ID: 'c1548221bcf0e3c3ad40b6946a8fe595') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ade5d71a72fd35fa2c3d611d532c5aa DependenciesID=2326582cf3a55e93cf657c14266cf3d7 StaticDependenciesID=a4899a98ae27454f9de330e357a0f7c1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4647 unused Assets / (6.8 MB). Loaded Objects now: 5616.
-Memory consumption went from 203.3 MB to 196.6 MB.
-Total: 8.510767 ms (FindLiveObjects: 0.591391 ms CreateObjectMapping: 0.470618 ms MarkObjects: 5.081926 ms  DeleteObjects: 2.190163 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-10-31T13:54:18.199696Z
-  Time since last request: 108.18854386300001 seconds.
-  importAddress: GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter
-Importing 'GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 49abd25c95ba523ee9de3a7432b59c70' -> (Import Result ID: '722752b716deb4b539d0633959337406') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ade5d71a72fd35fa2c3d611d532c5aa DependenciesID=296f8172b88a8e9126cbaa28008638e2 StaticDependenciesID=e1831f5ad36fe3ccf5ca3023d3f17f92 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4647 unused Assets / (6.8 MB). Loaded Objects now: 5616.
-Memory consumption went from 203.4 MB to 196.6 MB.
-Total: 9.305089 ms (FindLiveObjects: 0.468580 ms CreateObjectMapping: 0.238707 ms MarkObjects: 6.094930 ms  DeleteObjects: 2.375444 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-10-31T13:54:27.071848Z
-  Time since last request: 8.862205341 seconds.
-  importAddress: GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter
-Importing 'GUID: 49abd25c95ba523ee9de3a7432b59c70 - Path: Assets/Game/Scripts/PanelController.cs - Importer: PreviewImporter' with importer (PreviewImporter)
-Imported 'GUID: 49abd25c95ba523ee9de3a7432b59c70' -> (Import Result ID: '2e6a79a4a3e674ef691b1ae1ad9725f8') in 0.000 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ade5d71a72fd35fa2c3d611d532c5aa DependenciesID=200c8c5bde838a4e3719f4cc67bdeddb StaticDependenciesID=c95bd626eaa36bf97fd4cc114835a1ef 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Native extension for LinuxStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.565 seconds
-Domain Reload Profiling: 1142ms
-	BeginReloadAssembly (157ms)
-		DisableScriptedObjects (7ms)
-		CreateAndSetChildDomain (34ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (36ms)
-	LoadAllAssembliesAndSetupDomain (366ms)
-		LoadAssemblies (198ms)
-		TypeCache.Refresh (9ms)
-		AnalyzeDomain (95ms)
-			BuildScriptInfoCaches (92ms)
-	FinalizeReload (566ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (88ms)
-			ProcessInitializeOnLoadAttributes (223ms)
-			ProcessInitializeOnLoadMethodAttributes (52ms)
-		AwakeInstancesAfterBackupRestoration (19ms)
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4656 unused Assets / (6.6 MB). Loaded Objects now: 5619.
-Memory consumption went from 203.4 MB to 196.8 MB.
-Total: 7.043635 ms (FindLiveObjects: 0.408357 ms CreateObjectMapping: 0.197774 ms MarkObjects: 4.553208 ms  DeleteObjects: 1.777818 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-[Licensing::Client] Successfully resolved entitlement details
-Begin MonoManager ReloadAssembly
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Native extension for LinuxStandalone target not found
-[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
-[Package Manager] Unable to send message (not connected to server process).
-[Package Manager] Cannot connect to Unity Package Manager local server
-ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
-Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  0.555 seconds
-Domain Reload Profiling: 1131ms
-	BeginReloadAssembly (159ms)
-		DisableScriptedObjects (6ms)
-		CreateAndSetChildDomain (40ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (8ms)
-	initialDomainReloadingComplete (33ms)
-	LoadAllAssembliesAndSetupDomain (367ms)
-		LoadAssemblies (194ms)
-		TypeCache.Refresh (8ms)
-		AnalyzeDomain (97ms)
-			BuildScriptInfoCaches (94ms)
-	FinalizeReload (556ms)
-		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (88ms)
-			ProcessInitializeOnLoadAttributes (217ms)
-			ProcessInitializeOnLoadMethodAttributes (49ms)
-		AwakeInstancesAfterBackupRestoration (19ms)
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 4656 unused Assets / (6.8 MB). Loaded Objects now: 5622.
-Memory consumption went from 203.5 MB to 196.7 MB.
-Total: 7.400723 ms (FindLiveObjects: 0.436306 ms CreateObjectMapping: 0.250265 ms MarkObjects: 4.776724 ms  DeleteObjects: 1.829790 ms)
-
-Prepare: number of updated asset objects reloaded= 0
-========================================================================
-Received Prepare
-AcceleratorClientConnectionCallback - disconnected - :0
-Unloading 63 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 63 unused Assets / (5.2 MB). Loaded Objects now: 5622.
-Memory consumption went from 201.1 MB to 195.9 MB.
-Total: 6.648725 ms (FindLiveObjects: 0.311825 ms CreateObjectMapping: 0.117706 ms MarkObjects: 4.690231 ms  DeleteObjects: 1.389875 ms)
+Unloading 65 unused Assets / (5.2 MB). Loaded Objects now: 5566.
+Memory consumption went from 194.8 MB to 189.6 MB.
+Total: 6.908686 ms (FindLiveObjects: 0.339629 ms CreateObjectMapping: 0.115130 ms MarkObjects: 5.076867 ms  DeleteObjects: 1.233663 ms)
 
 Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Editor is closing down
@@ -1130,5 +865,4 @@ Process exiting
 
 SDL leaked 2 allocations
 Turn on UNITY_SDL_ALLOCATION_TRACKING for detailed information.
-Vulkan PSO: data extracted [new size=36, old size=0, incomplete=0]
-Vulkan PSO: Saved size[36] path[/tmp/DefaultCompany/My project/vulkan_pso_cache.bin] success=1 headerChanged=1 sizeChanged=1
+Vulkan PSO: Pipeline cache has not changed skipping save handle[50a030a0]

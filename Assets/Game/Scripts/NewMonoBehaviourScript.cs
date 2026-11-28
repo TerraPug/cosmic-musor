@@ -1,5 +1,4 @@
 using UnityEngine;
-using UnityEngine.UI;
 
 public class NewMonoBehaviourScript : MonoBehaviour
 {
@@ -7,32 +6,70 @@ public class NewMonoBehaviourScript : MonoBehaviour
     public int o2 = 75;
     public int sheild = 50;
     public float timer = 0.0f;
-    public int hptext;
-    public int o2text;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    public PanelController panelController;
+
     void Start()
     {
-        
+        if (panelController != null)
+        {
+            panelController.UpdateUI(healthpoints, o2);
+        }
     }
 
-    // Update is called once per frame
     void Update()
     {
-        hptext = healthpoints;
-        o2text = o2;
-        
-        if(o2<=0.0f)
+        if (healthpoints <= 0)
         {
-            healthpoints = healthpoints - 100;
-            Debug.Log(healthpoints);
+            return;
         }
-        timer = timer + Time.deltaTime;
-        if(timer>=3.0f)
+
+        timer += Time.deltaTime;
+        if (timer >= 3.0f)
         {
-            o2 = o2 - 3;
+            if (o2 > 0)
+            {
+                o2 -= 3;
+                if (o2 < 0) 
+                {
+                    o2 = 0;
+                }
+            }
+            else
+            {
+                TakeDamage(1);
+            }
+
             timer = 0.0f;
-            Debug.Log(o2);
+            
+            if (panelController != null)
+            {
+                panelController.UpdateUI(healthpoints, o2);
+            }
         }
-        
+    }
+
+    public void TakeDamage(int damage)
+    {
+        if (healthpoints <= 0)
+        {
+            return;
+        }
+
+        healthpoints -= damage;
+
+        if (healthpoints < 0)
+        {
+            healthpoints = 0;
+        }
+
+        if (panelController != null)
+        {
+            panelController.UpdateUI(healthpoints, o2);
+        }
+
+        if (healthpoints == 0)
+        {
+            Debug.Log("Смерть настигла тебя, конец.");
+        }
     }
 }
